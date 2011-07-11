@@ -2,6 +2,6 @@
 
 ## Protocol
 
-[[Public Keys]]
-[[Header Format]]
-[[Category Codes]]
+[[Public Keys]] <br>
+[[Header Format]] <br>
+[[Category Codes]] <br>
