@@ -235,16 +235,6 @@
 * A16 `Android`  <br>
 * A17 `Nintendo 3DS`  <br>
 
-###Type  <br>
-
-* <del>B1 `ISO` </del>   <br>
-* B2 `Rip`  <br>
-* B3 `Retail`  <br>
-* B4 `DLC`  <br>
-* <del>B5 `Other` </del>   <br>
-* B6 `Patch`  <br>
-* B7 `Crack`  <br>
-
 ###Genre  <br>
 
 * C1 `Action`  <br>
