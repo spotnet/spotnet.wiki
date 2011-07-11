@@ -1,7 +1,8 @@
 #Spotnet
 
-## Protocol
+## Specifications
 
-[[Public Keys]] <br>
+[[XML Format]] <br>
 [[Header Format]] <br>
 [[Category Codes]] <br>
+[[Public Keys]] <br>
