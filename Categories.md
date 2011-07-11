@@ -1,13 +1,13 @@
-#Image
+##Image
 
-##Type  <br>
+###Type  <br>
 
 * Z1 `Movie`  <br>
 * Z2 `Series`  <br>
 * Z3 `Book`  <br>
 * Z4 `Erotic`  <br>
 
-##Format  <br>
+###Format  <br>
 
 * A1 `DivX`   <br>
 * A2 `WMV`  <br>
@@ -21,7 +21,7 @@
 * A10 `x264`   <br>
 * A11 `DVD9`   <br>
 
-##Source  <br>
+###Source  <br>
 
 * B1 `Cam` (Movies)  <br>
 * <del>B2 `(S)VCD` </del>  <br>
@@ -35,7 +35,7 @@
 * B10 `Telesync` (Movies)  <br>
 * B11 `Scan` (Books)  <br>
 
-##Language  <br>
+###Language  <br>
 
 * C1 `No subtitles` (Movies)  <br>
 * C2 `Dutch subtitles (external)` (Movies)  <br>
@@ -52,7 +52,7 @@
 * C15 `Spanish Audio/Written` (Movies/Books)   <br>
 * C16 `Asian Audio/Written` (Movies/Books)   <br>
 
-##Genre  <br>
+###Genre  <br>
 
 * D1 `Action` (Movies)  <br>
 * D2 `Adventure` (Movies/Books)  <br>
@@ -125,9 +125,9 @@
 * D89 `Hentai` (Erotic)  <br>
 * D90 `Outdoors` (Erotic)  <br>
 
-#Audio  <br>
+##Audio  <br>
 
-##Type  <br>
+###Type  <br>
 
 * Z1 `Album`  <br>
 * Z2 `Liveset`  <br>
@@ -146,7 +146,7 @@
 * A8 `APE`   <br>
 * A9 `FLAC`   <br>
 
-##Source  <br>
+###Source  <br>
 
 * A1 `CD`  <br>
 * A2 `Radio`  <br>
@@ -156,7 +156,7 @@
 * A6 `Vinyl`  <br>
 * A7 `Stream`  <br>
 
-##Bitrate  <br>
+###Bitrate  <br>
 
 * C1 `Variabel`  <br>
 * C2 `< 96kbit`  <br>
@@ -169,7 +169,7 @@
 * C9 `Lossless`  <br>
 * <del>C10 `Other` </del>   <br>
 
-##Genre  <br>
+###Genre  <br>
 
 * D1 `Blues`  <br>
 * D2 `Compilation`  <br>
@@ -211,9 +211,9 @@
 * D38 `Latin`  <br>
 * D39 `Live`  <br>
 
-#Games  <br>
+##Games  <br>
 
-##Platform  <br>
+###Platform  <br>
 
 * A1 `Windows`  <br>
 * A2 `Macintosh`  <br>
@@ -233,7 +233,7 @@
 * A16 `Android`  <br>
 * A17 `Nintendo 3DS`  <br>
 
-##Type  <br>
+###Type  <br>
 
 * <del>B1 `ISO` </del>   <br>
 * B2 `Rip`  <br>
@@ -243,7 +243,7 @@
 * B6 `Patch`  <br>
 * B7 `Crack`  <br>
 
-##Genre  <br>
+###Genre  <br>
 
 * C1 `Action`  <br>
 * C2 `Adventure`  <br>
@@ -264,9 +264,9 @@
 * C16 `Music`  <br>
 * C18 `Party`  <br>
 
-#Applications  <br>
+##Applications  <br>
 
-##Platform  <br>
+###Platform  <br>
 
 * A1 `Windows`  <br>
 * A2 `Macintosh`  <br>
@@ -277,7 +277,7 @@
 * A7 `iOs`  <br>
 * A8 `Android`  <br>
 
-##Genre  <br>
+###Genre  <br>
 
 * B1 `Audio`  <br>
 * B2 `Video`  <br>
