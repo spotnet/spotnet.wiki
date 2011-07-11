@@ -9,11 +9,11 @@ Example: `Subject: Ubuntu 9.40 | LinuxStuff`<br>
 ___
 ### From
 
-`From: [Nickname] <[RANDOM]@[CAT][KEY-ID][SUBCAT].[SIZE].[RANDOM].[DATE].[CUSTOM-KEY].[CUSTOM-VALUE].[SIGNATURE]>`<br>
+`From: [Nickname] <[RANDOM]@[CAT][KEY-ID][SUBCAT].[SIZE].[RANDOM].[DATE].[CUSTOM-ID].[CUSTOM-VALUE].[SIGNATURE]>`<br>
 
 For `KEY-ID` see [[Public Keys]]<br>
 For `SUBCAT` see [[Category Codes]]<br>
-For `CUSTOM-KEY` see [[Extension Codes]]<br>
+For `CUSTOM-ID` see [[Extension Codes]]<br>
 
 Example:<br> `From: Teemong <159789@47a03b03c00c11d20.4109345074.159789.1390325415.00.2011.sukBBfVNyljvXc7DSdmtzurDj2XouObDtX24O0o>`<br>
 ___
