@@ -304,7 +304,7 @@
 * <del>B23 `Optimalisatiesoftware` </del>   <br>
 * B24 `Security`  <br>
 * B25 `System`  <br>
-* B26 `Other`  <br>
+* <del>B26 `Other`  </del><br>
 * B27 `Education`  <br>
 * B28 `Office`  <br>
 * B29 `Internet`  <br>
