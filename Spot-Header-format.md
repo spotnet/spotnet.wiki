@@ -13,6 +13,7 @@ ___
 
 Example: `From: Teemong <159789@47a03b03c00c11d20.4109345074.159789.1390325415.00.2011.sukBBfVNyljvXc7DSdmtzurDj2XouObDtX24O0o>`<br>
 
+For `CUSTOM-KEY` see [[Extension Codes]]
 ___
 ### X-XML
 
