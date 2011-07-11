@@ -8,4 +8,4 @@
 [[Spot XML Format]] <br>
 [[Spot Header Format]] <br>
 [[Comment Header Format]] <br>
-[[Custom Extensions]] <br>
+[[Custom Extension Codes]] <br>
