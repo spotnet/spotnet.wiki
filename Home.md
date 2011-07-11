@@ -2,7 +2,10 @@
 
 ## Specifications
 
-[[XML Format]] <br>
-[[Header Format]] <br>
-[[Category Codes]] <br>
 [[Public Keys]] <br>
+[[Category Codes]] <br>
+
+[[Spot XML Format]] <br>
+[[Spot Header Format]] <br>
+[[Comment Header Format]] <br>
+
