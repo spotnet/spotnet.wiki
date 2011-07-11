@@ -11,8 +11,9 @@ ___
 
 `From: [Nickname] <[RANDOM]@[CAT][KEY-ID][SUBCAT].[SIZE].[RANDOM].[DATE].[CUSTOM-KEY].[CUSTOM-VALUE].[SIGNATURE]>`<br>
 
-Note: For `KEY-ID` see [[Public Keys]]<br>
-Note: For `CUSTOM-KEY` see [[Extension Codes]]<br>
+For `KEY-ID` see [[Public Keys]]<br>
+For `SUBCAT` see [[Category Codes]]<br>
+For `CUSTOM-KEY` see [[Extension Codes]]<br>
 
 Example:<br> `From: Teemong <159789@47a03b03c00c11d20.4109345074.159789.1390325415.00.2011.sukBBfVNyljvXc7DSdmtzurDj2XouObDtX24O0o>`<br>
 ___
@@ -21,7 +22,7 @@ ___
 `X-XML: [XML]` <br>
 `X-XML-Signature: [XML-Signature]`<br>
 
-Note: For `XML` see [[Spot XML Format]]<br>
+For `XML` see [[Spot XML Format]]<br>
 
 Example:<br>
 
