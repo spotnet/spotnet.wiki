@@ -1,1 +1,7 @@
-Welcome to the Spotnet wiki!
+#Spotnet
+
+## Protocol
+
+[Header Format]
+[Public Keys]
+[Category Codes]
