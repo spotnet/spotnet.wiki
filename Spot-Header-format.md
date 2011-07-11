@@ -16,7 +16,7 @@ Example: `From: Teemong <159789@47a03b03c00c11d20.4109345074.159789.1390325415.V
 ___
 ### X-XML
 
-`X-XML: [XML]` (See [[XML Format]])<br>
+`X-XML: [XML]` (See [[Spot XML Format]])<br>
 `X-XML-Signature: [XML-Signature]`<br>
 
 Example:
