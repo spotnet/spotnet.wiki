@@ -9,9 +9,9 @@ Example: `Subject: Ubuntu 9.40 | LinuxStuff`<br>
 ___
 ### From
 
-`From: [Nickname] <[RANDOM]@[CAT][KEY-ID][SUBCATS].[SIZE].[ID].[DATE].[RESERVED].[RESERVED].[SIGNATURE]>`<br>
+`From: [Nickname] <[RANDOM]@[CAT][KEY-ID][SUBCAT].[SIZE].[RANDOM].[DATE].[CUSTOM-KEY].[CUSTOM-VALUE].[SIGNATURE]>`<br>
 
-Example: `From: Teemong <159789@47a03b03c00c11d20.4109345074.159789.1390325415.V7E.aZc.sukBBfVNyljvXc7DSdmtzurDj2XouObDtX24O0o>`<br>
+Example: `From: Teemong <159789@47a03b03c00c11d20.4109345074.159789.1390325415.00.2011.sukBBfVNyljvXc7DSdmtzurDj2XouObDtX24O0o>`<br>
 
 ___
 ### X-XML
@@ -38,4 +38,4 @@ Example:
 ___
 ### Message-ID
 
-...
+Todo...
