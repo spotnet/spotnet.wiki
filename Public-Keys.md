@@ -1,8 +1,6 @@
-## Central Keys
+## Client Keys
 
 ***
-**FTD** ( Key-ID: **1** )
-`1k6RNDVD6yBYWR6kHmwzmSud7JkNV4SMigBrs+jFgOK5Ldzwl17mKXJhl+su/GR9` <BR>
 **Spotnet** ( Key-ID: **3** )
 `uiyChPV23eguLAJNttC/o0nAsxXgdjtvUvidV2JL+hjNzc4Tc/PPo2JdYvsqUsat` <BR>
 
@@ -31,6 +29,8 @@
 `<vaaHp9taPnRVbYZaa5etSK6y4Caft5aOrnzqfjPljgD2UE/89TBz6JbA/NeJpK+p>` <BR>
 **Biky**
 `<s7xw10e0wq6dZgrkD59T9F/lj0zSaht0Zv0gYVvS2gR7I4VPjo/TrqxhwSP3by//>` <BR>
+**Blowan**
+`<zNOkGYubV87uJaL1KIqqHHs+nKWNwhD0yNEu0Mz4TKBVkDkxdTB8RvcAa79tMyaL>` <BR>
 **Bradje**
 `<0pGKk73HQkkj1waqHSjuMtpqAuAhItXNYXOQXHQL+rqORxzqMMoQeg523iJKUbvf>` <BR>
 **CaptainSalvo**
