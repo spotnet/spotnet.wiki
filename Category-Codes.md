@@ -16,7 +16,7 @@
 * A3 `MPG`   <br>
 * A4 `DVD5`   <br>
 * A5 `HD Overig`   <br>
-* <del>A6 `ePub`</del>  <br>
+* A6 `ePub`  <br>
 * A7 `Bluray`   <br>
 * <del>A8 `HD-DVD` </del> <br>
 * <del>A9 `WMV-HD` </del><br>
