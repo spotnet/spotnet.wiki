@@ -2,6 +2,7 @@
 
 `<Spotnet>`<br>
 `<Posting>`<br>
+`<Key>3</Key>`<br>
 `<Poster>Teemong</Poster>`<br>
 `<Title>Ubuntu 9.40</Title>`<br>
 `<Tag>LinuxStuff</Tag>`<br>
