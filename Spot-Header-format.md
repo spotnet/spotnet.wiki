@@ -33,14 +33,13 @@ ___
 ### X-User
 
 `X-User-Key: [User-Key]`<br>
-`X-User-Avatar: [Gravatar-MD5]`<br>
+`X-User-Avatar: [Base64 Image]`<br>
 `X-User-Signature: [User-Signature]`<br>
 
 Example:<br>
 
-`X-User-Key: <RSAKeyValue><Modulus>uoxCwiw0BolNvpf0uK/NT/PkASivVYmINaC/cv8gQRG5vfYOz4Sz3mV</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>`<br>
-`X-User-Avatar: 3b16b9921c1b32f19064d06f78f74978`<br>
 `X-User-Signature: gcffOhouZy5vHnzoGI5e8X2D3Dlls2PIzYrz9KRyVmDxAXLHw`<br>
+`X-User-Key: <RSAKeyValue><Modulus>uoxCwiw0BolNvpf0uK/NT/PkASivVYmINaC/cv8gQRG5vfYOz4Sz3mV</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>`<br>
 
 ___
 ### Message-ID
