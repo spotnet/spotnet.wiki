@@ -18,8 +18,8 @@
 * A5 `HD Overig`   <br>
 * A6 `ePub`  <br>
 * A7 `Bluray`   <br>
-* <del>A8 `HD-DVD` </del> <br>
-* <del>A9 `WMV-HD` </del><br>
+* A8 `HD-DVD`  <br>
+* A9 `WMV-HD` <br>
 * A10 `x264`   <br>
 * A11 `DVD9`   <br>
 
