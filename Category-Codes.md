@@ -15,11 +15,11 @@
 * A2 `WMV`  <br>
 * A3 `MPG`   <br>
 * A4 `DVD5`   <br>
-* A5 `HD Overig`   <br>
+* <del> A5 `HD Overig (deprecated)`</del>   <br>
 * A6 `ePub`  <br>
 * A7 `Bluray`   <br>
-* A8 `HD-DVD`  <br>
-* A9 `WMV-HD` <br>
+* <del> A8 `HD-DVD (deprecated)`</del> <br>
+* <del> A9 `WMV-HD (deprecated)`</del> <br>
 * A10 `x264`   <br>
 * A11 `DVD9`   <br>
 
