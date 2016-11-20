@@ -22,6 +22,9 @@
 * <del> A9 `WMV-HD (deprecated)`</del> <br>
 * A10 `x264`   <br>
 * A11 `DVD9`   <br>
+* A12 `PDF` (Books)   <br>
+* A13 `Bitmap` <br>
+* A14 `Vector` <br>
 
 ###Source  <br>
 
