@@ -33,9 +33,12 @@
 * <del>B6 `Other` </del>   <br>
 * <del>B7 `Satelite` </del>   <br>
 * B8 `R5` (Movies)  <br>
-* <del> B9 `Telecine` </del>   <br>
+* B9 `Telecine` <br>
 * B10 `Telesync` (Movies)  <br>
 * B11 `Scan` (Books)  <br>
+* B12 `WEB-DL` (Movies)  <br>
+* B13 `WEBRip` (Movies)  <br>
+* B14 `HDRip` (Movies)  <br>
 
 ###Language  <br>
 
