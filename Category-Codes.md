@@ -8,7 +8,7 @@
 * Z2 `Series`  <br>
 * Z3 `Book`  <br>
 * Z4 `Erotic`  <br>
-* Z5 `Image`  <br>
+* Z5 `Picture`  <br>
 
 ###Format  <br>
 
