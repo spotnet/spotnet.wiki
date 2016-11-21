@@ -24,8 +24,8 @@
 * A10 `x264`   <br>
 * A11 `DVD9`   <br>
 * A12 `PDF` (Books)   <br>
-* A13 `Bitmap` <br>
-* A14 `Vector` <br>
+* A13 `Bitmap (Image)` <br>
+* A14 `Vector (Image)` <br>
 
 ###Source  <br>
 
