@@ -1,4 +1,5 @@
 #Category Codes
+updated 22-11-2016 with new spotnet 1901 category's (bold)
 
 ##Image
 
@@ -8,7 +9,7 @@
 * Z2 `Series`  <br>
 * Z3 `Book`  <br>
 * Z4 `Erotic`  <br>
-* Z5 `Picture`  <br>
+* **Z5** `Picture`  <br>
 
 ###Format  <br>
 
@@ -40,9 +41,9 @@
 * B9 `Telecine` <br>
 * B10 `Telesync` (Movies)  <br>
 * B11 `Scan` (Books)  <br>
-* B12 `WEB-DL` (Movies)  <br>
-* B13 `WEBRip` (Movies)  <br>
-* B14 `HDRip` (Movies)  <br>
+* **B12** `WEB-DL` (Movies)  <br>
+* **B13** `WEBRip` (Movies)  <br>
+* **B14** `HDRip` (Movies)  <br>
 
 ###Language  <br>
 
