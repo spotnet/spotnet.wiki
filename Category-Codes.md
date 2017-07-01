@@ -27,8 +27,8 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * A12 `PDF (Books)`   <br>
 * A13 `Bitmap (Picture)` <br>
 * A14 `Vector (Picture)` <br>
-* **A15 `3D (Picture) (In development)`** <br>
-* **A16 `UHD (Picture) (In development)`** <br>
+* **A15 `3D (Movie) (In development)`** <br>
+* **A16 `UHD (Movie) (In development)`** <br>
 
 ###Source  <br>
 
