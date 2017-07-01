@@ -24,9 +24,11 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * <del> A9 `WMV-HD (deprecated)`</del> <br>
 * A10 `x264`   <br>
 * A11 `DVD9`   <br>
-* **A12 `PDF (Books)`**   <br>
-* **A13 `Bitmap (Picture)`** <br>
-* **A14 `Vector (Picture)`** <br>
+* A12 `PDF (Books)`   <br>
+* A13 `Bitmap (Picture)` <br>
+* A14 `Vector (Picture)` <br>
+* **A15 `3D (Picture) (In development)`** <br>
+* **A16 `UHD (Picture) (In development)`** <br>
 
 ###Source  <br>
 
