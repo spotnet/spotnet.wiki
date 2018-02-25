@@ -1,5 +1,5 @@
 # Category Codes
-updated 22-11-2016 with new spotnet 1901 category's (bold)
+updated with new spotnet 1905 category's (bold)
 
 ## Image
 
@@ -9,7 +9,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * Z2 `Series`  <br>
 * Z3 `Book`  <br>
 * Z4 `Erotic`  <br>
-* **Z5** `Picture`  <br>
+* Z5 `Picture`  <br>
 
 ### Format  <br>
 
@@ -244,7 +244,8 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * A15 `iOs`  <br>
 * A16 `Android`  <br>
 * A17 `Nintendo 3DS`  <br>
-* **A18** `Playstation 4 (PS4)`  <br>
+* **A18 `Playstation 4 (PS4)` **  <br>
+* **A19 `XBox one (XBO)` **  <br>
 
 ### Genre  <br>
 
