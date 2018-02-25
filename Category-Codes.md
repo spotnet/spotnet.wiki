@@ -1,4 +1,3 @@
-# Category Codes
 updated with new spotnet 1905 category's (bold)
 
 ## Image
