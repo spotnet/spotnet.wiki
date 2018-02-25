@@ -244,8 +244,8 @@ updated with new spotnet 1905 category's (bold)
 * A15 `iOs`  <br>
 * A16 `Android`  <br>
 * A17 `Nintendo 3DS`  <br>
-* **A18 `Playstation 4 (PS4)` **  <br>
-* **A19 `XBox one (XBO)` **  <br>
+* **A18 `Playstation 4 (PS4)`**  <br>
+* **A19 `XBox one (XBO)`**  <br>
 
 ### Genre  <br>
 
