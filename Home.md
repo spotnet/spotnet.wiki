@@ -1,4 +1,4 @@
-#Spotnet
+# Spotnet
 
 ## Specifications
 
