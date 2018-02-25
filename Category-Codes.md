@@ -1,4 +1,4 @@
-#Category Codes
+# Category Codes
 updated 22-11-2016 with new spotnet 1901 category's (bold)
 
 ## Image
@@ -11,7 +11,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * Z4 `Erotic`  <br>
 * **Z5** `Picture`  <br>
 
-###Format  <br>
+### Format  <br>
 
 * A1 `DivX`   <br>
 * A2 `WMV`  <br>
@@ -30,7 +30,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * **A15 `3D (Movie) (In development)`** <br>
 * **A16 `UHD (Movie) (In development)`** <br>
 
-###Source  <br>
+### Source  <br>
 
 * B1 `Cam` (Movies)  <br>
 * <del>B2 `(S)VCD` </del>  <br>
@@ -47,7 +47,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * **B13** `WEBRip` (Movies)  <br>
 * **B14** `HDRip` (Movies)  <br>
 
-###Language  <br>
+### Language  <br>
 
 * C1 `No subtitles` (Movies)  <br>
 * C2 `Dutch subtitles (external)` (Movies)  <br>
@@ -64,7 +64,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * C15 `Spanish Audio/Written` (Movies/Books)   <br>
 * C16 `Asian Audio/Written` (Movies/Books)   <br>
 
-###Genre  <br>
+### Genre  <br>
 
 * D1 `Action` (Movies)  <br>
 * D2 `Adventure` (Movies/Books)  <br>
@@ -137,16 +137,16 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * D89 `Hentai` (Erotic)  <br>
 * D90 `Outdoors` (Erotic)  <br>
 
-##Audio  <br>
+## Audio  <br>
 
-###Type  <br>
+### Type  <br>
 
 * Z1 `Album`  <br>
 * Z2 `Liveset`  <br>
 * Z3 `Podcast`  <br>
 * Z4 `Audiobook`  <br>
 
-##Format  <br>
+## Format  <br>
 
 * A1 `MP3`   <br>
 * A2 `WMA`   <br>
@@ -158,7 +158,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * A8 `APE`   <br>
 * A9 `FLAC`   <br>
 
-###Source  <br>
+### Source  <br>
 
 * A1 `CD`  <br>
 * A2 `Radio`  <br>
@@ -168,7 +168,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * A6 `Vinyl`  <br>
 * A7 `Stream`  <br>
 
-###Bitrate  <br>
+### Bitrate  <br>
 
 * C1 `Variabel`  <br>
 * C2 `< 96kbit`  <br>
@@ -181,7 +181,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * C9 `Lossless`  <br>
 * <del>C10 `Other` </del>   <br>
 
-###Genre  <br>
+### Genre  <br>
 
 * D1 `Blues`  <br>
 * D2 `Compilation`  <br>
@@ -223,9 +223,9 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * D38 `Latin`  <br>
 * D39 `Live`  <br>
 
-##Games  <br>
+## Games  <br>
 
-###Platform  <br>
+### Platform  <br>
 
 * A1 `Windows`  <br>
 * A2 `Macintosh`  <br>
@@ -244,8 +244,9 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * A15 `iOs`  <br>
 * A16 `Android`  <br>
 * A17 `Nintendo 3DS`  <br>
+* **A18** `Playstation 4 (PS4)`  <br>
 
-###Genre  <br>
+### Genre  <br>
 
 * C1 `Action`  <br>
 * C2 `Adventure`  <br>
@@ -266,9 +267,9 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * C16 `Music`  <br>
 * C18 `Party`  <br>
 
-##Applications  <br>
+## Applications  <br>
 
-###Platform  <br>
+### Platform  <br>
 
 * A1 `Windows`  <br>
 * A2 `Macintosh`  <br>
@@ -279,7 +280,7 @@ updated 22-11-2016 with new spotnet 1901 category's (bold)
 * A7 `iOs`  <br>
 * A8 `Android`  <br>
 
-###Genre  <br>
+### Genre  <br>
 
 * B1 `Audio`  <br>
 * B2 `Video`  <br>
