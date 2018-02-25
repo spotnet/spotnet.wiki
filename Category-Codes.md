@@ -1,9 +1,9 @@
 #Category Codes
 updated 22-11-2016 with new spotnet 1901 category's (bold)
 
-##Image
+## Image
 
-###Type  <br>
+### Type  <br>
 
 * Z1 `Movie`  <br>
 * Z2 `Series`  <br>
