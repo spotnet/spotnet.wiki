@@ -1,5 +1,5 @@
 updated with new spotnet 1905 category's (bold) <br>
-Numbers now correspond with the numbers in the spot FROM header
+Numbers now correspond with the numbers in the spot FROM header. See [[Spot header format]].<br>
 
 ***
 
