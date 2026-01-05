@@ -12,7 +12,7 @@ ___
 `From: [Nickname] <[USER-MODULUS].[USER-SIGNATURE]@[CAT][KEY-ID][SUBCATS].[SIZE].[DEPRECATED].[DATE].[CUSTOM-ID].[CUSTOM-VALUE].[SERVER-SIGNATURE]>`<br>
 
 For `KEY-ID` see [[Public Keys]]<br>
-For `SUBCATS` see [[Category Codes]] **the values from there -1 are in the header**<br>
+For `SUBCATS` see [[Category Codes]] <br>
 For `CUSTOM-ID` see [[Extension Codes]]<br>
 
 Example:<br> `From: Teemong <uoxCwiw0BolNvpf0uK-sNT-sPkASivVYmINaC-scv8gQRG5vfYOz4Sz3mV.gcffOhouZy5vHnzoGI5e8X2D3Dlls2PIzYrz9KRyVmDxAXLHw@47a03b03c00c11d20.4109345074.10.1390325415.1.NL.sukBBfVNyljvXc7DSdmtzurDj2XouObDtX24O0o>`<br>
