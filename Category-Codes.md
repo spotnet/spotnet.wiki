@@ -2,6 +2,9 @@ updated with new spotnet 1905 category's (bold)
 
 ``The categories in message header are -1 then mentioned here.``
 
+
+***
+
 ## Image (cat=1)
 
 ### Type  <br>
@@ -138,7 +141,10 @@ updated with new spotnet 1905 category's (bold)
 * D89 `Hentai` (Erotic)  <br>
 * D90 `Outdoors` (Erotic)  <br>
 
-## Audio  cat = 2 <br>
+
+***
+
+## Audio (cat = 2) <br>
 
 ### Type  <br>
 
@@ -224,7 +230,9 @@ updated with new spotnet 1905 category's (bold)
 * D38 `Latin`  <br>
 * D39 `Live`  <br>
 
-## Games cat = 3 <br>
+***
+
+## Games (cat = 3) <br>
 
 ### Platform  <br>
 
@@ -269,7 +277,9 @@ updated with new spotnet 1905 category's (bold)
 * C16 `Music`  <br>
 * C18 `Party`  <br>
 
-## Applications  cat = 4 <br>
+***
+
+## Applications  (cat = 4) <br>
 
 ### Platform  <br>
 
