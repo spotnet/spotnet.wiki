@@ -1,6 +1,6 @@
 updated with new spotnet 1905 category's (bold)
 
-``The categories in message header are -1 then mentioned here.``
+**The categories in message header are -1 then mentioned here.**
 
 
 ***
