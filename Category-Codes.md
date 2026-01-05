@@ -234,6 +234,8 @@ updated with new spotnet 1905 category's (bold)
 
 ## Games (cat = 3) <br>
 
+### Type : none <br>
+
 ### Platform  <br>
 
 * A1 `Windows`  <br>
@@ -280,6 +282,8 @@ updated with new spotnet 1905 category's (bold)
 ***
 
 ## Applications  (cat = 4) <br>
+
+### Type : none <br>
 
 ### Platform  <br>
 
