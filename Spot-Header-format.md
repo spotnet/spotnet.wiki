@@ -2,10 +2,10 @@
 
 ### Subject
 
-`Subject: [Title] | [Tag]`<br>
+`Subject: [Title] | [Tag] | [Filename]`<br>
 
-Note: `TAG` is optional.<br><br>
-Example: `Subject: Ubuntu 9.40 | LinuxStuff`<br>
+Note: `TAG` and `Filename` are optional.<br><br>
+Example: `Subject: Ubuntu 9.40 | LinuxStuff | Somefile`<br>
 ___
 ### From
 
